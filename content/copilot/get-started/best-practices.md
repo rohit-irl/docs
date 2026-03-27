@@ -84,6 +84,22 @@ There are several adjustments you can make to steer {% data variables.product.pr
   * For {% data variables.copilot.copilot_chat_short %} in your IDE, see [AUTOTITLE](/copilot/using-github-copilot/asking-github-copilot-questions-in-your-ide#sharing-feedback) for instructions specific to your environment.
   * For {% data variables.copilot.copilot_chat_dotcom_short %}, leave a comment on the [feedback discussion](https://github.com/orgs/community/discussions/110314).
 
+## Use {% data variables.product.prodname_copilot_short %} for debugging
+
+{% data variables.product.prodname_copilot_short %} can help you understand and fix errors in your code. Instead of only fixing issues manually, you can ask Copilot to explain why an error occurred or how to resolve it.
+
+**Tips for debugging with Copilot:**
+
+* Ask directly:  
+  > "Why am I getting [error message] in this code?"  
+  Copilot can provide explanations about syntax errors, logical mistakes, or runtime issues.
+
+* Request fixes and alternatives:  
+  > "Suggest a corrected version of this function that avoids the error"
+
+* Understand the root cause:  
+  Copilot can help identify if the error is due to variable misuse, wrong function calls, or misconfigured logic.
+
 ## Stay up-to-date on {% data variables.product.prodname_copilot_short %}'s features
 
 New features are regularly added to {% data variables.product.prodname_copilot_short %} to create new abilities, build on existing features, and improve the user experience. To stay up-to-date with {% data variables.product.prodname_copilot_short %}'s features, see the [changelog](https://github.blog/changelog/label/copilot/).

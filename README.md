@@ -1,38 +1,81 @@
-# GitHub Docs <!-- omit in toc -->
+# GitHub Docs
 
-Welcome to GitHub Docs! GitHub’s documentation is open source, meaning anyone from inside or outside the company can contribute. For full contributing guidelines, visit our [contributing guide](https://docs.github.com/en/contributing).
+Welcome to **GitHub Docs**!
 
+GitHub's documentation is open source, which means anyone—inside or outside GitHub—can contribute. For full contribution guidelines, see the contributing guide.
 
-## Quick links by contributor type
+---
 
-* **Hubbers (GitHub employees):** See [CONTRIBUTING.md](https://github.com/github/docs-content/blob/main/CONTRIBUTING.md) in the `docs-content` repository for GitHub-specific processes.
+## Quick Links
 
-* **Open source contributors:** See [CONTRIBUTING.md](https://github.com/github/docs/blob/main/.github/CONTRIBUTING.md) in the `docs` repository for a quick-start summary.
+### GitHub Employees (Hubbers)
 
-## How we sync changes across Docs repositories
+See `CONTRIBUTING.md` in the `docs-content` repository for GitHub-specific workflows and contribution processes.
 
-There are two GitHub Docs repositories: 
+### Open Source Contributors
 
-- **`github/docs`** (public): Open to external contributions
+See `CONTRIBUTING.md` in the `docs` repository for a quick-start guide to contributing.
 
-- **`github/docs-internal`** (private): For GitHub employee contributions. 
+---
 
-The two repositories sync frequently. Content changes in one are reflected in the other.  Hubbers might prefer to post in `docs` when working with a customer, but `docs` has limitations on the types of contributions it accepts to safeguard the site and our workflows. Internal contributions should usually go to `docs-internal`.
+## Repository Structure
 
-**Important:** The `docs` repository accepts contributions to content files (`.md` files in `/content` and select `/data` sections like reusables only). Infrastructure files, workflows, and site-building code are not open for external modification.
+GitHub Docs is maintained across two repositories:
 
-## New to contributing
+| Repository | Visibility | Purpose |
+|------------|------------|---------|
+| `github/docs` | Public | Accepts community contributions |
+| `github/docs-internal` | Private | Used for GitHub employee contributions |
 
-Here are some resources to help you get started with open source contributions:
+Changes are synchronized regularly between both repositories to keep documentation consistent.
 
-* [Finding ways to contribute to open source on GitHub](https://docs.github.com/en/get-started/exploring-projects-on-github/finding-ways-to-contribute-to-open-source-on-github)
-* [Set up Git](https://docs.github.com/en/get-started/git-basics/set-up-git)
-* [GitHub flow](https://docs.github.com/en/get-started/using-github/github-flow)
-* [Collaborating with pull requests](https://docs.github.com/en/github/collaborating-with-pull-requests)
+### Contribution Scope
+
+The public `github/docs` repository accepts contributions only to:
+
+- Markdown content files (`.md`) in the `/content` directory
+- Approved reusable content in selected `/data` sections
+
+The following are not open for external contributions:
+
+- Infrastructure files
+- Workflows and GitHub Actions
+- Site-building code
+- Internal tooling configurations
+
+---
+
+## Getting Started
+
+If you're new to open source, these resources may help:
+
+- Finding ways to contribute to open source on GitHub
+- Set up Git
+- GitHub Flow
+- Collaborating with Pull Requests
+
+---
 
 ## License
 
 This project is dual-licensed under:
 
-* **Creative Commons Attribution 4.0** - for documentation and content in the assets, content, and data folders (see [LICENSE](LICENSE))
-* **MIT License** - for code (see [LICENSE-CODE](LICENSE-CODE))
+### Creative Commons Attribution 4.0 (CC BY 4.0)
+
+Applies to documentation and content within:
+
+- `/assets`
+- `/content`
+- `/data`
+
+See `LICENSE` for details.
+
+### MIT License
+
+Applies to source code and development-related files.
+
+See `LICENSE-CODE` for details.
+
+---
+
+Thank you for helping improve GitHub Docs.
